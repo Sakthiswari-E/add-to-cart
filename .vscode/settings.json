@@ -1,0 +1,10 @@
+{
+  "liveServer.settings.port": 5501,
+  "css.validate": false,
+  "tailwindCSS.experimental.classRegex": [
+    "tw`([^`]*)",
+    "tw=\"([^\"]*)",
+    "tw={\"([^\"}]*)",
+    "tw\\.\\w+`([^`]*)"
+  ]
+}
